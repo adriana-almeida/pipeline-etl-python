@@ -1,4 +1,3 @@
----
 
 # 📊 Pipeline ETL em Python com CSV
 
@@ -156,4 +155,4 @@ Projeto desenvolvido por **Adriana** como parte dos estudos em Análise e Desenv
 - Escreva o **código completo do ETL**?
 
 É só me dizer o que você quer que eu já te entrego pronto.
-```
+
